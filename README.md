@@ -6,7 +6,10 @@
 4. In SimHub select this device, named Porsche Panamera 970, in Multiple USB mode. Enable Arduino Custom Protocol and Use JavaScript, then paste the entire SimHubFormula\_Panamera970.js. SimHub adds the newline. Do not also open the same port as a Custom Serial Device.
 5. For BeamNG SH Telemetry/Extra, close the game, replace its active mods/simhubextras.zip with BeamNG/simhubextras.zip from this package, and restart. Keep one active copy and put the backup outside mods. 
 
-## 
+## Outside Temperature Activation:
+1.windows_weather.exe runs in the background, fetches weather hourly and writes the local temperature cache.
+2.User.PanameraWeather.dll goes directly in the SimHub installation folder, beside SimHubWPF.exe. Enable PanameraWeatherPlugin in SimHub’s plugin settings, then restart SimHub.
+3.The supplied SimHub Custom Protocol formula reads the plugin’s temperature and sends it to the Arduino.
 
 ## Launch-control rule
 
