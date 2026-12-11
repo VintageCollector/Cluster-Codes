@@ -10,7 +10,6 @@ Note: I've used a Mega due to size of code, as it wont flash on an Uno.
 
 4.Put all the zip files in BeamNG folder inside your BeamNG's mod folder
 
-## 
 
 ## Launch-control rule
 
@@ -20,6 +19,20 @@ Enabled for BeamNG, ETS2, ATS and original Assetto Corsa only:
 2. RPM is greater than 4000, hold Brake and press Gas Pedal at same time.
 3. Gear in Drive or first Drive/Sport: D, S or M1.
 4. ESC/DSC (TC) is ON.
+
+## Installing the F10 Assist Control app & mod files for (Auto Start/Stop, Auto beams, Auto Hold):
+1. Extract this ZIP. Close SimHub, then run Setup.exe. Press the install button, which install the mods for BeamNG only. There is a second experimental option for ETS2 but it is still under beta and may not work properly yet. 
+2. BeamNG: manually copy the ZIPs from BeamNG folder into your current user
+   folder's mods directory. Restart BeamNG.
+ ( ADAS Plus source: https://www.beamng.com/resources/advanced-driver-assistance-systems-plus-adas.35926/)
+5. Restart SimHub, enable F10 Assist Control in its plugin list, and open the
+   desktop app. Start your game. One formula and sketch support all three games (BeamNG, ETS2 and ATS).
+## Optional:## 
+   ETS2/ATS: close both games. In Setup.exe click Install ETS2 / ATS companion.
+   Select each game's installation root (contains bin/win_x64), one at a time.
+   This installs the companion DLL. Keep SimHub's existing game plugin too.
+   Do not put the DLL or BeamNG ZIPs in ETS2/ATS Mod Manager.
+
 
 ## Features available: 
 
