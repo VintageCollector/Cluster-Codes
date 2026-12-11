@@ -35,6 +35,8 @@ Enabled for BeamNG, ETS2, ATS and original Assetto Corsa only:
 
 <img width="505" height="988" alt="image" src="https://github.com/user-attachments/assets/88235b4d-1d33-498c-b75d-b984fb1829f9" />
 
+<img width="4000" height="3000" alt="20261211_102606" src="https://github.com/user-attachments/assets/a777e607-0f9b-40d9-9a42-3be7ae9399a1" />
+
 
 ## Features available: 
 
