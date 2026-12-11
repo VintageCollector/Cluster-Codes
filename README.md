@@ -43,7 +43,7 @@ Enabled for BeamNG, ETS2, ATS and original Assetto Corsa only:
 1. Make sure to add the attached mod .zip files are added to the BeamNG mod folder and then activated in the game to have some features enabled. 
 2. Then AUTO H & AUTO H + Green Parking Brake indicator lamps with work showing when the feature is activated & car is stopped with brakes applied. 
 3. Auto High Beams are ON for cars that support it. 
-4. Cruise control is available. It’s a combination of Cruise indicator and LIM indicators (without the LIM indicator bulb). 
+4. Adaptive Cruise control is available.
 5. Fog Lamps (front and rear) indicators available . 
 6. Turn indicators available.
 7. Low and high beam indicators available.
@@ -51,13 +51,12 @@ Enabled for BeamNG, ETS2, ATS and original Assetto Corsa only:
 9. Auto Start/Stop works with attached mod.
 10. SLI - Speed Limit Information Indicator (coding of cluster required if not activated), is now activated in the game.
 11. Eco Pro: Charge - Power gauge fixed. Still needs some smoothing.
-12. Lane assist indicator now appears, but testing in game still ongoing as it causes some issues with cruise and still not working properly. Could be a mod issue too? 
+12. Lane assist indicator now fully working with updated custom mod. (coding of cluster required if not activated)
+13. Traffic collision system also now working. (coding of cluster required if not activated)
 
 ## Features under testing:
 
-1. Lane indicator (coding of cluster required if not activated)
-2. Efficiency Dynamics charging gauge still needs to be figured out.
-
+1. Efficiency Dynamics charging gauge still needs some smoothing.
 
 ## LCD button wiring
 Use four normally-open momentary buttons, matching the user's original test sketch:
