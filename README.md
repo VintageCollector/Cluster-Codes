@@ -33,6 +33,8 @@ Enabled for BeamNG, ETS2, ATS and original Assetto Corsa only:
    This installs the companion DLL. Keep SimHub's existing game plugin too.
    Do not put the DLL or BeamNG ZIPs in ETS2/ATS Mod Manager.
 
+<img width="505" height="988" alt="image" src="https://github.com/user-attachments/assets/88235b4d-1d33-498c-b75d-b984fb1829f9" />
+
 
 ## Features available: 
 
