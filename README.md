@@ -1,3 +1,6 @@
+## Supported Games:
+The features listed below are fully functional with BeamNG only. For ETS2/ATS most of the basic functions are working. Assetto Corsa is also implemented but not has been tested.
+
 ## Hardware and installation
 
 1.Connect Arduino board to your PC and Seeed Studio CAN-BUS Shield V2.0 to Mega SPI. Shield MCP2515 assumed 16 MHz, 500 kbps
