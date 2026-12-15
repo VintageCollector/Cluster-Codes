@@ -1,29 +1,190 @@
+## Supported Games:
+The features listed below are fully functional with BeamNG only. For ETS2/ATS most of the basic functions are working. Assetto Corsa is also implemented in basic manner, but not has been tested.
+
 ## Hardware and installation
 
-1. Open Panamera970/Panamera970.ino in Arduino IDE. Select your Arduino board and upload this complete sketch folder. 
-2. Use the Seeed CAN\_BUS\_Shield library providing mcp2515\_can.h
-3. To change from CS 9 to CS 10 (if your shield is using CS 10), the go to Line 10 in ShCustomprotocol.h file and change it to " mcp2515_can canBus{10};"
-4. In SimHub select this device, named Porsche Panamera 970, in Multiple USB mode. Enable Arduino Custom Protocol and Use JavaScript, then paste the entire SimHubFormula\_Panamera970.js. SimHub adds the newline. Do not also open the same port as a Custom Serial Device.
-5. For BeamNG SH Telemetry/Extra, close the game, replace its active mods/simhubextras.zip with BeamNG/simhubextras.zip from this package, and restart. Keep one active copy and put the backup outside mods. 
+1.Connect Arduino board to your PC and Seeed Studio CAN-BUS Shield V2.0 to Mega SPI. Shield MCP2515 assumed 16 MHz, 500 kbps
 
-## 
+2.In Arduino IDE open the Mega folder, choose the CS Pin (9 or 10) selected on your shield. DisplayClientV2/DisplayClientV2.ino, select Tools → Board → Arduino Mega or Mega 2560, and compile/upload.
+
+3. Now open the Leonardo folder and upload the .ino file to the connected Arduino Leonardo.
+
+**Note:** I've used a Mega due to size of code, as it wont flash on an Uno.
+
+4.Put all the zip files in BeamNG folder inside your BeamNG's mod folder
+
+5. To manually install JavaScript, in Custom Protocol enable Use JavaScript, paste the complete text from SimHubFormula.js (F10_Assist_v2_0_22_Shifter_Installer/Runtime folder). Normally this should be taken care of by the F10 Assist setup.exe.
+   
+6. The hardware wiring for the Shifter and Mega-Leonardo Boards are at the very end.
 
 ## Launch-control rule
 
 Enabled for BeamNG, ETS2, ATS and original Assetto Corsa only:
 
 1. Speed should be 0mph/kmph
-2. RPM is greater than 2500, hold Brake and press Gas Pedal at same time.
-3. Gear in Drive or first Drive/Sport: D, D1, S1, A1 or M1.
-4. ESC/DSC (TC) is OFF.
+2. RPM is greater than 4000, hold Brake and press Gas Pedal at same time.
+3. Gear in Drive or first Drive/Sport: D, S or M1.
+4. ESC/DSC (TC) is ON.
+
+## Installing the F10 Assist Control app & mod files for (Auto Start/Stop, Auto beams, Auto Hold):
+1. Extract this ZIP. Close SimHub, Open the F10_Assist_v2_0_22_Shifter_Installer folder and run the Setup.exe file. Press the install button, which install the mods for BeamNG only. There is a second experimental option for ETS2 but it is still under beta and may not work properly yet. 
+2. BeamNG: manually copy the ZIPs from BeamNG folder into your current user
+   folder's mods directory. Restart BeamNG.
+ ( ADAS Plus source: https://www.beamng.com/resources/advanced-driver-assistance-systems-plus-adas.35926/)
+5. Restart SimHub, enable F10 Assist Control in its plugin list, and open the
+   desktop app. Start your game. One formula and sketch support all three games (BeamNG, ETS2 and ATS).
+## Optional:## 
+   ETS2/ATS: close both games. In Setup.exe click Install ETS2 / ATS companion.
+   Select each game's installation root (contains bin/win_x64), one at a time.
+   This installs the companion DLL. Keep SimHub's existing game plugin too.
+   Do not put the DLL or BeamNG ZIPs in ETS2/ATS Mod Manager.
+
+<img width="505" height="988" alt="image" src="https://github.com/user-attachments/assets/88235b4d-1d33-498c-b75d-b984fb1829f9" />
+
+<img width="4000" height="3000" alt="20261211_102606" src="https://github.com/user-attachments/assets/a777e607-0f9b-40d9-9a42-3be7ae9399a1" />
+
+
+## Features available: 
+
+1. Make sure to add the attached mod .zip files are added to the BeamNG mod folder and then activated in the game to have some features enabled. 
+2. Then AUTO H & AUTO H + Green Parking Brake indicator lamps with work showing when the feature is activated & car is stopped with brakes applied. 
+3. Auto High Beams are ON for cars that support it. 
+4. Adaptive Cruise control is available.
+5. Fog Lamps (front and rear) indicators available . 
+6. Turn indicators available.
+7. Low and high beam indicators available.
+8. Engine Oil temperature and fuel indicators are available.
+9. Auto Start/Stop works with attached mod.
+10. SLI - Speed Limit Information Indicator (coding of cluster required if not activated), is now activated in the game.
+11. Eco Pro: Charge - Power gauge fixed. Still needs some smoothing.
+12. Lane assist indicator now fully working with updated custom mod. (coding of cluster required if not activated)
+13. Traffic collision system also now working. (coding of cluster required if not activated)
+
+## Features under testing:
+
+1. Efficiency Dynamics charging gauge still needs some smoothing.
 
 ## LCD button wiring
-Use four normally-open momentary buttons, matching the user's original test sketch:
-Function	Mega digital pin	Other button terminal
-Up	- D6	
-Down	- D4	
-OK / Enter	- D5	
-Back / Return- 	D7	
+Use a normally-open momentary button with one terminal to Arduino Ground pin:
+Function	Mega digital pin	
+BC button - D3	
+
+## 8 Pin F10 Gear Shifter (older model):
+
+Shifter models tested (BMW Part No#): 61 31 9 251 186-01 & 61 31 9 239 506-01
+
+Pin 1 at left when looking to the socket.
+
+Shifter pin
+
+Connection
+
+1
+
+Fused +12V main supply
+
+2
+
++12V wake-up
+
+3
+
+CAN-L → Mega’s MCP2515 CAN-L
+
+4
+
+CAN-H → Mega’s MCP2515 CAN-H
+
+5
+
+Ground → power-supply ground and Arduino common ground
+
+6, 7
+
+Second CAN pair—leave disconnected
+
+8
+
+Not populated
+
+## Mega ↔ Leonardo jumpers
+
+Mega
+
+Leonardo
+
+D18 / TX1 →
+
+D0 / RX
+
+D19 / RX1 ←
+
+D1 / TX
+
+GND ↔
+
+GND
+
+**Note**: Both boards connect to the PC by USB. Don’t join their 5V pins. Leonardo needs no CAN shield
+
+## Leonardo game bindings
+
+These are USB gamepad button numbers—not physical Leonardo pins. No additional button wiring is needed.
+USB button
+
+BeamNG binding
+
+BeamNG internal name
+
+1
+
+F10 Shifter: Park
+
+button0
+
+2
+
+F10 Shifter: Reverse
+
+button1
+
+3
+
+F10 Shifter: Neutral
+
+button2
+
+4
+
+F10 Shifter: Drive
+
+button3
+
+5
+
+F10 Shifter: Upshift (+)
+
+button4
+
+6
+
+F10 Shifter: Downshift (−)
+
+button5
+
+7
+
+F10 Shifter: M/S (Automatic Sport)
+
+button6
+
+8
+
+F10 Shifter: Automatic
+
+button7
+
+**Note:** SimHub connects to Mega only; BeamNG reads Leonardo as a game controller.
 
 ## Arduino Libraries list
 Here are all the libraries that you need to compile the various sketches uploaded on this server. Download the libraries.zip file from the Drive link, inside the extracted libraries folder you will find a bunch of folder. These are the various libraries used in the codes, copy all of them and paste it inside your Documents>Arduino>libraries folder.
