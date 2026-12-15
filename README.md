@@ -3,15 +3,15 @@ The features listed below are fully functional with BeamNG only. For ETS2/ATS mo
 
 ## Hardware and installation
 
-1.Connect Arduino board to your PC and Seeed Studio CAN-BUS Shield V2.0 to Mega SPI. Shield MCP2515 assumed 16 MHz, 500 kbps
+1. Connect Arduino board to your PC and Seeed Studio CAN-BUS Shield V2.0 to Mega SPI. Shield MCP2515 assumed 16 MHz, 500 kbps
 
-2.In Arduino IDE open the Mega folder, choose the CS Pin (9 or 10) selected on your shield. DisplayClientV2/DisplayClientV2.ino, select Tools → Board → Arduino Mega or Mega 2560, and compile/upload.
+2. In Arduino IDE open the Mega folder, choose the CS Pin (9 or 10) selected on your shield. DisplayClientV2/DisplayClientV2.ino, select Tools → Board → Arduino Mega or Mega 2560, and compile/upload.
 
 3. Now open the Leonardo folder and upload the .ino file to the connected Arduino Leonardo.
 
 **Note:** I've used a Mega due to size of code, as it wont flash on an Uno.
 
-4.Put all the zip files in BeamNG folder inside your BeamNG's mod folder
+4. Put all the zip files in BeamNG folder inside your BeamNG's mod folder
 
 5. To manually install JavaScript, in Custom Protocol enable Use JavaScript, paste the complete text from SimHubFormula.js (F10_Assist_v2_0_22_Shifter_Installer/Runtime folder). Normally this should be taken care of by the F10 Assist setup.exe.
    
