@@ -77,53 +77,29 @@ Pin 1 at left when looking to the socket.
 
 Shifter pin
 
-Connection
+Connection 
+Pin 1: Fused +12V main supply
 
-1
+Pin 2: +12V wake-up
 
-Fused +12V main supply
+Pin 3: CAN-L → Mega’s MCP2515 CAN-L
 
-2
+Pin 4: CAN-H → Mega’s MCP2515 CAN-H
 
-+12V wake-up
+Pin 5: Ground → power-supply ground and Arduino common ground
 
-3
+Pins 6, 7: Second CAN pair—leave disconnected
 
-CAN-L → Mega’s MCP2515 CAN-L
-
-4
-
-CAN-H → Mega’s MCP2515 CAN-H
-
-5
-
-Ground → power-supply ground and Arduino common ground
-
-6, 7
-
-Second CAN pair—leave disconnected
-
-8
-
-Not populated
+Pin 8: Not populated
 
 ## Mega ↔ Leonardo jumpers
 
-Mega
+Put Dupont jumper cables between
+- Mega Pin D18 / TX1 → Leonardo D0 / RX
 
-Leonardo
+- Mega D19 / RX1 ← Leonardo D1 / TX
 
-D18 / TX1 →
-
-D0 / RX
-
-D19 / RX1 ←
-
-D1 / TX
-
-GND ↔
-
-GND
+- Mega GND ↔ Leonardo GND
 
 **Note**: Both boards connect to the PC by USB. Don’t join their 5V pins. Leonardo needs no CAN shield
 
