@@ -69,37 +69,36 @@ Use a normally-open momentary button with one terminal to Arduino Ground pin:
 Function	Mega digital pin	
 BC button - D3	
 
-## 8 Pin F10 Gear Shifter (older model):
+## F10 Gear Shifter (8 Pin older model):
 
 Shifter models tested (BMW Part No#): 61 31 9 251 186-01 & 61 31 9 239 506-01
 
 Pin 1 at left when looking to the socket.
 
-Shifter pin
+**Shifter pin connections:**
 
-Connection 
-Pin 1: Fused +12V main supply
+**Pin 1**: Fused +12V main supply
 
-Pin 2: +12V wake-up
+**Pin 2**: +12V wake-up
 
-Pin 3: CAN-L → Mega’s MCP2515 CAN-L
+**Pin 3:** CAN-L → Mega’s MCP2515 CAN-L
 
-Pin 4: CAN-H → Mega’s MCP2515 CAN-H
+**Pin 4:** CAN-H → Mega’s MCP2515 CAN-H
 
-Pin 5: Ground → power-supply ground and Arduino common ground
+**Pin 5:** Ground → power-supply ground and Arduino common ground
 
-Pins 6, 7: Second CAN pair—leave disconnected
+**Pins 6, 7:** Second CAN pair—leave disconnected
 
-Pin 8: Not populated
+**Pin 8:** Not populated
 
 ## Mega ↔ Leonardo jumpers
 
 Put Dupont jumper cables between
-- Mega Pin D18 / TX1 → Leonardo D0 / RX
+- **Mega Pin** D18 / TX1 → Leonardo Pin D0 / RX
 
-- Mega D19 / RX1 ← Leonardo D1 / TX
+- **Mega Pin** D19 / RX1 ← **Leonardo Pin** D1 / TX
 
-- Mega GND ↔ Leonardo GND
+- **Mega** GND ↔ **Leonardo** GND
 
 **Note**: Both boards connect to the PC by USB. Don’t join their 5V pins. Leonardo needs no CAN shield
 
@@ -108,57 +107,24 @@ Put Dupont jumper cables between
 These are USB gamepad button numbers—not physical Leonardo pins. No additional button wiring is needed.
 USB button
 
-BeamNG binding
+**BeamNG binding joystick Leonardo**
 
 BeamNG internal name
+1. F10 Shifter: Park -> button0
 
-1
+2. F10 Shifter: Reverse -> button1
 
-F10 Shifter: Park
+3. F10 Shifter: Neutral -> button2
 
-button0
+4. F10 Shifter: Drive -> button3
 
-2
+5. F10 Shifter: Upshift (+) -> button4
 
-F10 Shifter: Reverse
+6. F10 Shifter: Downshift (−) -> button5
 
-button1
+7. F10 Shifter: M/S (Automatic Sport) -> button6
 
-3
-
-F10 Shifter: Neutral
-
-button2
-
-4
-
-F10 Shifter: Drive
-
-button3
-
-5
-
-F10 Shifter: Upshift (+)
-
-button4
-
-6
-
-F10 Shifter: Downshift (−)
-
-button5
-
-7
-
-F10 Shifter: M/S (Automatic Sport)
-
-button6
-
-8
-
-F10 Shifter: Automatic
-
-button7
+8. F10 Shifter: Automatic -> button7
 
 **Note:** SimHub connects to Mega only; BeamNG reads Leonardo as a game controller.
 
