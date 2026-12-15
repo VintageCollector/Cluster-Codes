@@ -9,7 +9,7 @@ The features listed below are fully functional with BeamNG only. For ETS2/ATS mo
 
 3. Now open the Leonardo folder and upload the .ino file to the connected Arduino Leonardo.
 
-**Note:** I've used a Mega due to size of code, as it wont flash on an Uno.
+  **Note:** I've used a Mega due to size of code, as it wont flash on an Uno.
 
 4. Put all the zip files in BeamNG folder inside your BeamNG's mod folder
 
