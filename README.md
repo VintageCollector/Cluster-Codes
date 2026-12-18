@@ -51,15 +51,16 @@ Enabled for BeamNG, ETS2, ATS and original Assetto Corsa only:
 2. Then AUTO H & AUTO H + Green Parking Brake indicator lamps with work showing when the feature is activated & car is stopped with brakes applied. 
 3. Auto High Beams are ON for cars that support it. 
 4. Adaptive Cruise control is available.
-5. Fog Lamps (front and rear) indicators available . 
-6. Turn indicators available.
-7. Low and high beam indicators available.
-8. Engine Oil temperature and fuel indicators are available.
-9. Auto Start/Stop works with attached mod.
-10. SLI - Speed Limit Information Indicator (coding of cluster required if not activated), is now activated in the game.
-11. Eco Pro: Charge - Power gauge fixed. Still needs some smoothing.
-12. Lane assist indicator now fully working with updated custom mod. (coding of cluster required if not activated)
-13. Traffic collision system also now working. (coding of cluster required if not activated)
+5. LIM function also available from 30kmph onwards.
+6. Fog Lamps (front and rear) indicators available . 
+7. Turn indicators available.
+8. Low and high beam indicators available.
+9. Engine Oil temperature and fuel indicators are available.
+10. Auto Start/Stop works with attached mod.
+11. SLI - Speed Limit Information Indicator (coding of cluster required if not activated), is now activated in the game.
+12. Eco Pro: Charge - Power gauge fixed. Still needs some smoothing.
+13. Lane assist indicator now fully working with updated custom mod. (coding of cluster required if not activated)
+14. Traffic collision system also now working. (coding of cluster required if not activated)
 
 ## Features under testing:
 
