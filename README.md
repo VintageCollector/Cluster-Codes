@@ -24,7 +24,7 @@ Enabled for BeamNG, ETS2, ATS and original Assetto Corsa only:
 1. Speed should be 0mph/kmph
 2. RPM is greater than 4000, hold Brake and press Gas Pedal at same time.
 3. Gear in Drive or first Drive/Sport: D, S or M1.
-4. ESC/DSC (TC) is ON.
+4. Drive mode should be Sport plus or Traction
 
 ## Installing the F10 Assist Control app & mod files for (Auto Start/Stop, Auto beams, Auto Hold):
 1. Extract this ZIP. Close SimHub, Open the F10_Assist_v2_0_22_Shifter_Installer folder and run the Setup.exe file. Press the install button, which install the mods for BeamNG only. There is a second experimental option for ETS2 but it is still under beta and may not work properly yet. 
