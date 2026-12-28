@@ -53,4 +53,5 @@ https://www.youtube.com/watch?v=DfoEeDiIlP4
 
 ## Credits
 Special thanks to exycal for helping with Manual Gear indications (Tiktok:https://www.tiktok.com/@exycal)
+and to Jall9023 for helping with the coolant gauge (TikTok: https://www.tiktok.com/@jall9023?_r=1&_t=ZS-9Cb3BvXXAyw)
 
