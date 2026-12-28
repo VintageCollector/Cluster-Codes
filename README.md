@@ -46,7 +46,7 @@ D7 - RIGHT
 D3 - OK
 
 ## F10 Assist app installation for ADAS and Lane Assist:
-1. Install the F10AssistControl.exe from the Sources folder and activate the plugin in simhub.
+1. Install the F10AssistControl.exe from the SharedAssist folder and activate the plugin in simhub.
 
 ## Arduino Libraries list ##
 Here are all the libraries that you need to compile the various sketches uploaded on this server. Download the libraries.zip file from the Drive link, inside the extracted libraries folder you will find a bunch of folder. These are the various libraries used in the codes, copy all of them and paste it inside your Documents>Arduino>libraries folder. https://drive.google.com/file/d/12Rs2FqrABOIPdF6imUb3-447yJGPziGY/view?usp=sharing
