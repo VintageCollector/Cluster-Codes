@@ -135,3 +135,23 @@ BeamNG internal name
 ## Arduino Libraries list
 Here are all the libraries that you need to compile the various sketches uploaded on this server. Download the libraries.zip file from the Drive link, inside the extracted libraries folder you will find a bunch of folder. These are the various libraries used in the codes, copy all of them and paste it inside your Documents>Arduino>libraries folder.
 https://drive.google.com/file/d/12Rs2FqrABOIPdF6imUb3-447yJGPziGY/view?usp=sharing
+
+# F10 simulator credits
+
+## BeamNG assistance mods
+
+- **Angelo Matteo (angelo234)** — original Driver Assistance System foundation.
+  https://github.com/angelo234/driver_assistance_angelo234
+- **KRtekTM** — ADAS+ extension used for adaptive cruise, lane centering,
+  collision mitigation and related systems, with subsequent F10 modifications.
+  https://github.com/KRtkovo-eu-AI/BeamNG-ADAS-plus
+
+## BMW cluster CAN references
+
+| Feature | Credit |
+| --- | --- |
+| Clock, ACC, Lane assist, warning car icon and distance bars | Veikko Soininen (veikkos), f02-can-cluster: 0x289 display encoding, adapted for this F10 integration. |
+| Special thanks to my dear friends Mikey - aka [@mr_goofy😂](https://www.tiktok.com/@mr_goofy_mikey_?_r=1&_t=ZS-9CctQfKaTIu)for the BMW_F10_M5 sketch/notes for  improving my initial test fields including Check Control messages, SLI etc. |
+| Also thank you very much to my friends Yannik [@Vampyr_Yannik](https://www.tiktok.com/@eliteyannik?_r=1&_t=ZS-9Cctb7Ct5Oy) & Albert [@albert._c](https://www.tiktok.com/@albert._c?_r=1&_t=ZS-9CctdBZZQqF) also for providing lot of information regarding the checksums and among other features. |
+
+Veikko: https://github.com/veikkos/f02-can-cluster
