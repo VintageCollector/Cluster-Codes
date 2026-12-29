@@ -77,6 +77,8 @@ https://drive.google.com/file/d/12Rs2FqrABOIPdF6imUb3-447yJGPziGY/view?usp=shari
 
 # F10 simulator credits
 
+## The first person I would like to thank is [Marcin](https://github.com/Marcin648) who helped start the F10 project I believe at least online. Though I found a lot of can ID and info through time consuming brute force method and little from online forums for my G30 cluster which then motivated to try on the F10, it was Marcin's crc checksum that that helped give the much needed push to get the rpm part and other stuff going which has become almost perfect with refinement over the years!!
+
 ## BeamNG assistance mods
 
 - **Angelo Matteo (angelo234)** — original Driver Assistance System foundation.
@@ -89,8 +91,7 @@ https://drive.google.com/file/d/12Rs2FqrABOIPdF6imUb3-447yJGPziGY/view?usp=shari
 
 | Feature | Credit |
 | --- | --- |
-| Clock, ACC, Lane assist, warning car icon and distance bars | Veikko Soininen (veikkos), f02-can-cluster: 0x289 display encoding, adapted for this F10 integration. |
+| Clock, ACC, Lane assist, warning car icon and distance bars | Veikko Soininen [veikkos](https://github.com/veikkos/f02-can-cluster), f02-can-cluster: 0x289 display encoding, adapted for this F10 integration. |
 | Special thanks to my dear friends Mikey - aka [@mr_goofy😂](https://www.tiktok.com/@mr_goofy_mikey_?_r=1&_t=ZS-9CctQfKaTIu)for the BMW_F10_M5 sketch/notes for  improving my initial test fields including Check Control messages, SLI etc. |
 | Also thank you very much to my friends Yannik [@Vampyr_Yannik](https://www.tiktok.com/@eliteyannik?_r=1&_t=ZS-9Cctb7Ct5Oy) & Albert [@albert._c](https://www.tiktok.com/@albert._c?_r=1&_t=ZS-9CctdBZZQqF) also for providing lot of information regarding the checksums and among other features. |
-
-Veikko: https://github.com/veikkos/f02-can-cluster
+| Also thank you to Roli for this contribution for the F10 shifter which helped me to mod and setup my 8-pin shifter. [r00li](https://github.com/r00li/CarCluster) |
