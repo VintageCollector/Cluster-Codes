@@ -49,4 +49,4 @@ BeamNG internal name
 
 ## Credits:
 
-| Thank you to Roli for this contribution for the F10 shifter which helped me to mod and setup my 8-pin shifter. [r00li](https://github.com/r00li/CarCluster) |
+Thank you to Roli for this contribution for the F10 shifter which helped me to mod and setup my 8-pin shifter. [r00li](https://github.com/r00li/CarCluster)
